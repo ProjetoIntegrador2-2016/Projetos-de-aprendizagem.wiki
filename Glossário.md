@@ -27,7 +27,15 @@ Quaisquer arestas com gradiente de intensidade superior a *maxVal* a certeza de 
 
 O primeiro argumento é a imagem de entrada. Segundo e terceiro argumento são os valores mínimo e máximoL respectivamente. O terceiro argumento é o tamanho da abertura
 
-** cv2.arcLength**
+** cv2.approxPolyD(contour, precision)**
+
+Se aproxima de uma curva(s) poligonal com a precisão que se deseje. Dada uma curva composta de segmentos de linhas, esta função encontra uma curva semelhante com n pontos.
+
+precision = distância máxima do contorno para contorno aproximado. É um parâmetro de precisão, ou seja, o quanto é aceitável.
+
+![Ramer-Douglas](https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Douglas-Peucker_animated.gif/220px-Douglas-Peucker_animated.gif)
+
+**cv2.arcLength()**
 
 Calcula um perímetro de contorno de um comprimento da curva.
 
