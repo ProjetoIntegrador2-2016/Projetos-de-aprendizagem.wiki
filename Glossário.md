@@ -27,6 +27,12 @@ Quaisquer arestas com gradiente de intensidade superior a *maxVal* a certeza de 
 
 O primeiro argumento é a imagem de entrada. Segundo e terceiro argumento são os valores mínimo e máximoL respectivamente. O terceiro argumento é o tamanho da abertura
 
+** cv2.arcLength**
+
+Calcula um perímetro de contorno de um comprimento da curva.
+
+http://docs.opencv.org/2.4/modules/imgproc/doc/structural_analysis_and_shape_descriptors.html#arclength
+
 **cv2.cvtColor()**
 
 Função que converte imagens de um sistema de cores para outro, como BGR ↔ cinza, BGR ↔ HSV, entre outros.
