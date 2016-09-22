@@ -13,6 +13,13 @@ O módulo argparse possibilita passar argumentos ao programa que está sendo rod
 
 Referência: https://docs.python.org/3/library/argparse.html
 
+###C
+
+**Canny**
+Canny Edge Detection é um algoritmo de detecção de bordas.
+
+Referência: http://docs.opencv.org/3.1.0/da/d22/tutorial_py_canny.html
+
 ###D
 
 **deque**
