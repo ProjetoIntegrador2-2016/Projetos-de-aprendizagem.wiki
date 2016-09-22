@@ -21,11 +21,35 @@ Canny Edge Detection é um algoritmo de detecção de bordas.
 
 Referência: http://docs.opencv.org/3.1.0/da/d22/tutorial_py_canny.html
 
+**cv2.Canny(image, minVal, maxVal)**
+
+Quaisquer arestas com gradiente de intensidade superior a *maxVal* a certeza de ser bordas e aqueles abaixo minval a certeza de ser não-arestas, de modo descartados. Aqueles que ficam entre estes dois limites são bordas classificados ou não arestas com base em sua conectividade. Se eles estiverem conectados à pixels "certeza de ponta", eles são considerados parte de bordas. Caso contrário, eles também são descartados.
+
+O primeiro argumento é a imagem de entrada. Segundo e terceiro argumento são os valores mínimo e máximoL respectivamente. O terceiro argumento é o tamanho da abertura
+
 **cv2.cvtColor()**
 
 Função que converte imagens de um sistema de cores para outro, como BGR ↔ cinza, BGR ↔ HSV, entre outros.
 
 Referência: http://docs.opencv.org/3.1.0/df/d9d/tutorial_py_colorspaces.html
+
+**cv2.findContours()**
+
+Referências: 
+
+- Encontrar contornos
+    * http://docs.opencv.org/trunk/d4/d73/tutorial_py_contours_begin.html
+
+- Contour Retrieval Mode
+
+    * http://docs.opencv.org/trunk/d9/d8b/tutorial_py_contours_hierarchy.html
+
+- Flags: CHAIN_APPROX_SIMPLE e CHAIN_APPROX_NONE
+
+    * http://opencvpython.blogspot.com.br/2013/01/contours-5-hierarchy.html
+
+
+**cv2.drawContours()**
 
 ###D
 
