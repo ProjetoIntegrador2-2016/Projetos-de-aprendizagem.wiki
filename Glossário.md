@@ -16,9 +16,16 @@ Referência: https://docs.python.org/3/library/argparse.html
 ###C
 
 **Canny**
+
 Canny Edge Detection é um algoritmo de detecção de bordas.
 
 Referência: http://docs.opencv.org/3.1.0/da/d22/tutorial_py_canny.html
+
+**cv2.cvtColor()**
+
+Função que converte imagens de um sistema de cores para outro, como BGR ↔ cinza, BGR ↔ HSV, entre outros.
+
+Referência: http://docs.opencv.org/3.1.0/df/d9d/tutorial_py_colorspaces.html
 
 ###D
 
