@@ -41,6 +41,9 @@ Calcula um perímetro de contorno de um comprimento da curva.
 
 http://docs.opencv.org/2.4/modules/imgproc/doc/structural_analysis_and_shape_descriptors.html#arclength
 
+**cv2.boundingRect**
+Calcula o up-direito retângulo delimitador de um conjunto de pontos.
+
 **cv2.cvtColor()**
 
 Função que converte imagens de um sistema de cores para outro, como BGR ↔ cinza, BGR ↔ HSV, entre outros.
