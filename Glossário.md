@@ -48,6 +48,11 @@ Referências:
 
     * http://opencvpython.blogspot.com.br/2013/01/contours-5-hierarchy.html
 
+**cv2.contourArea()**
+
+Calcula uma área de contorno.
+
+Referência: http://docs.opencv.org/2.4/modules/imgproc/doc/structural_analysis_and_shape_descriptors.html#contourarea
 
 **cv2.drawContours()**
 
