@@ -5,6 +5,14 @@
 
 ***
 
+###A
+
+**argparse**
+
+O módulo argparse possibilita passar argumentos ao programa que está sendo rodado através da própria linha de comando. O argparse permite também definir argumentos obrigatórios e não obrigatórios.
+
+Referência: https://docs.python.org/3/library/argparse.html
+
 ###D
 
 **deque**
