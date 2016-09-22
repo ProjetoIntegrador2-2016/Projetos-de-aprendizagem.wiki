@@ -1,0 +1,1 @@
+Principais bibliotecas e funções utilizadas.
